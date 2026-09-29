@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "eb0b3db0cc38efd015a151ea",
+  "owner": "dshyseegh",
+  "repo": "page-4516ed3b15c8d0b2bf9de8c1",
+  "title": "快柠檬",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4516ed3b15c8d0b2bf9de8c1",
+      "a": "快柠檬",
+      "b": "",
+      "entity": "快柠檬",
+      "brand": "快柠檬",
+      "separator": "",
+      "path": "index.html",
+      "hash": "1240fa178cf93c13278fa9db1a9b274feb824a6cff020953076cae51696c9e7d",
+      "content": {
+        "keyword1": "快柠檬",
+        "keyword2": "",
+        "primary_entity": "快柠檬",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "快柠檬提供机场订阅与VPN网络加速说明，梳理配置流程、使用场景与套餐入口，并给出客户端下载指引，便于在官网完成开通与连接。",
+          "AI_DESCRIPTION": "快柠檬提供机场订阅与VPN网络加速说明，梳理配置流程、使用场景与套餐入口，并给出客户端下载指引，便于在官网完成开通与连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;background:#e8e9ee;color:#231a32;font-size:17px;line-height:1.75}a{color:#5a32a3;text-decoration:none}a:hover{text-decoration:underline}.top{background:#f4f3f7;border-bottom:1px solid #d9d5e3}.top-inner{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}.mark{font-weight:700;color:#5a32a3;letter-spacing:.06em}.nav{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px}.nav a{color:#3d364c}.hero{padding:22vh 20px 18vh}.hero-inner{max-width:960px;margin:0 auto}.hero h1{font-size:clamp(2.8rem,10vw,5rem);line-height:1.06;font-weight:800;letter-spacing:-.03em;color:#160e24;margin:0 0 28px}.lede{max-width:22em;font-size:1.14rem;color:#4d465c}.jump{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px}.jump a{display:inline-block;padding:10px 18px;background:#fff;border:1px solid #cfc6de;color:#5a32a3}.sec{padding:68px 20px}.sec-inner{max-width:800px;margin:0 auto}h2{font-size:clamp(1.42rem,3.4vw,1.88rem);line-height:1.3;margin:0 0 16px;color:#160e24}h3{font-size:1.06rem;margin:0 0 8px;color:#3d246e}.copy p{margin-bottom:16px;color:#3a3348}.process{background:#f4f3f7;border-top:1px solid #d9d5e3;border-bottom:1px solid #d9d5e3;padding:76px 20px}.kicker{font-size:13px;letter-spacing:.14em;color:#6e46c5;font-weight:700;margin-bottom:10px}.step{display:flex;gap:22px;padding:30px 0;border-bottom:1px solid #ddd7e8}.step:last-child{border-bottom:0}.num{flex:0 0 auto;width:58px;font-size:2rem;font-weight:800;color:#6e46c5;line-height:1.15}.step .body{flex:1;min-width:0}.scene-block{padding:24px 0;border-top:1px solid #d9d5e3}.scene-block:first-of-type{border-top:0}.panel{background:#fff;border:1px solid #d9d5e3;padding:26px 22px}.faq details{background:#fff;border:1px solid #d9d5e3;padding:14px 16px;margin-bottom:10px}.faq summary{font-weight:650;color:#271a3c;cursor:pointer}.faq details p{margin-top:10px;color:#4d465c}.foot{padding:42px 20px 58px;border-top:1px solid #d9d5e3;color:#6a6476;font-size:14px}.foot-inner{max-width:800px;margin:0 auto}.foot a{color:#6a6476;margin-right:14px}@media (max-width:640px){.hero{padding:16vh 16px 12vh}.step{flex-direction:column;gap:6px}.num{width:auto}.sec,.process{padding:48px 16px}}</style><main><header class=\"top\"><div class=\"top-inner\"><p class=\"mark\">快柠檬</p><nav class=\"nav\"><a href=\"#intro\">简介</a><a href=\"#process\">配置流程</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端</a><a href=\"#faq\">问答</a></nav></div></header><section class=\"hero\"><div class=\"hero-inner\"><h1>快柠檬</h1><p class=\"lede\">机场订阅、VPN 加速器与客户端下载，用大标题和留白把配置路径摊开。</p><p class=\"jump\"><a href=\"#process\">先看配置流程</a><a href=\"#clients\">前往客户端下载</a></p></div></section><section class=\"sec\" id=\"intro\"><div class=\"sec-inner copy\"><h2>关于快柠檬</h2><p>快柠檬是面向跨境访问需求的机场订阅与 VPN 服务入口。你在本站完成套餐开通后，下载客户端、导入订阅并选择线路，即可把网络加速落到日常浏览、资料查阅和远程协作里。</p><p>与把协议参数堆在首页不同，快柠檬官网把「怎么配」放在中间：先理解使用场景，再按步骤走完订阅、安装、导入和连接。流量、设备与价格只以套餐模块为准，正文不复述、不改写这些数值。</p><p>如果你在寻找快柠檬机场或快柠檬 VPN 的说明、套餐对照和客户端下载位置，按页面顺序阅读即可，不必在站外寻找额外安装包。</p></div></section><section class=\"process\" id=\"process\"><div class=\"sec-inner\"><p class=\"kicker\">操作说明</p><h2>配置流程：从开通到连上</h2><p class=\"copy\">第一次使用建议完整走完下面五步。卡住时回到对应区块核对，而不是反复卸载客户端。</p><div class=\"step\"><div class=\"num\">01</div><div class=\"body\"><h3>选定套餐</h3><p>打开本页套餐区域，按自己的使用时段、设备习惯做选择。月付与年付写在卡片上。完成支付后才会得到可导入的订阅链接。</p></div></div><div class=\"step\"><div class=\"num\">02</div><div class=\"body\"><h3>下载客户端</h3><p>到客户端下载区按操作系统选择应用。只使用本页入口，避免来路不明的安装包。装好后先不要手填节点，下一步会用订阅一次导入。</p></div></div><div class=\"step\"><div class=\"num\">03</div><div class=\"body\"><h3>导入订阅</h3><p>把开通后获得的订阅链接完整复制到客户端的「订阅 / 机场导入」。导入成功后执行一次更新，让线路列表出现。不要逐条手工添加服务器。</p></div></div><div class=\"step\"><div class=\"num\">04</div><div class=\"body\"><h3>选择线路并连接</h3><p>按延迟或用途挑选线路，开启连接。若客户端提供系统代理或虚拟网卡，按当前系统启用其中一种，让浏览器和其他应用走同一条加速通道。</p></div></div><div class=\"step\"><div class=\"num\">05</div><div class=\"body\"><h3>验证与日常使用</h3><p>连上后访问原先打不开的页面做一次确认。之后日常只需打开客户端、更新订阅、切换线路。某条线路不稳时先换线，不必重装整套工具。</p></div></div></div></section><section class=\"sec\" id=\"scenes\"><div class=\"sec-inner\"><h2>使用场景</h2><div class=\"scene-block\"><h3>查阅与学习</h3><p>打开海外公开资料、课程页或文档站点时，把快柠檬当作访问通道。先完成配置流程，再进入目标页面，减少在未连接状态下反复刷新。</p></div><div class=\"scene-block\"><h3>远程协作</h3><p>代码托管、在线文档和跨境会议对链路更敏感。连接成功后再打开协作软件，避免系统里同时残留其他代理规则。</p></div><div class=\"scene-block\"><h3>出行与多设备</h3><p>更换网络环境后，用同一条订阅在新设备上导入即可。同时在线数量以套餐说明为准，正文不另行给出设备上限。</p></div><div class=\"scene-block\"><h3>内容浏览</h3><p>若套餐卡片写明流媒体相关能力，使用时选择对应线路。没有写明的能力，不要默认所有平台都能打开。</p></div></div></section><section class=\"sec\" id=\"plans\"><div class=\"sec-inner\"><h2>套餐方案</h2><p class=\"copy\">下列价格与权益由系统按官方套餐注入。阅读卡片即可了解流量、设备和线路说明，请勿以转述数字为准。</p><div class=\"panel\">{{PLANS_HTML}}</div></div></section><section class=\"sec\" id=\"clients\"><div class=\"sec-inner\"><h2>客户端下载</h2><p class=\"copy\">客户端是把快柠檬机场订阅变成可连接状态的工具。下载后请回到配置流程完成导入。各系统入口如下，请从本页官方下载，不要使用第三方改包。</p><div class=\"panel\">{{CLIENTS_HTML}}</div></div></section><section class=\"sec faq\" id=\"faq\"><div class=\"sec-inner\"><h2>常见问题</h2><details><summary>快柠檬是什么服务？</summary><p>快柠檬是机场订阅与 VPN 网络加速服务。开通套餐后，通过客户端导入订阅即可连接，用于访问国际内容、查阅资料和远程协作。本页集中提供简介、配置流程、套餐与客户端下载。</p></details><details><summary>第一次使用要按什么顺序？</summary><p>按配置流程走：选定套餐、下载客户端、导入订阅、选择线路并连接，最后做一次访问验证。不需要先学会填写底层协议参数。</p></details><details><summary>机场订阅和客户端有什么区别？</summary><p>订阅是你的账号与线路权限；客户端是安装在设备上的程序。没有订阅，客户端拿不到可用线路；没有客户端，订阅链接也无法在系统里生效。两者都在本页有对应入口。</p></details><details><summary>可以在哪些设备上用？</summary><p>只要能安装对应客户端，就可以导入同一条订阅。具体同时在线数量和流量额度以套餐卡片为准，不要用口口相传的数字代替说明。</p></details><details><summary>连不上或访问异常怎么办？</summary><p>先确认订阅已更新、客户端显示已连接，再尝试更换线路。检查本机是否同时开着其他代理。若刚刚完成支付，稍等后再导入。仍异常时记下客户端提示，而不是反复卸载重装。</p></details><details><summary>套餐价格和年付在哪里看？</summary><p>请直接查看本页「套餐方案」区域。价格由系统注入，正文不会抄写或修改这些数值。</p></details><details><summary>客户端必须从快柠檬官网下载吗？</summary><p>建议只使用本页客户端下载入口，以便和订阅导入步骤对齐，并降低安装到来路不明安装包的风险。下载后仍需回到配置流程完成导入与连接。</p></details></div></section><footer class=\"foot\"><div class=\"foot-inner\"><p>快柠檬 · 机场订阅与网络加速</p><p><a href=\"#intro\">简介</a><a href=\"#process\">配置流程</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端下载</a><a href=\"#faq\">常见问题</a></p></div></footer></main>",
+          "hash": "1ceeaf8584d9b3a9e50544097491236b0df746e47be3bff1ab9b855fd0046b84",
+          "seo": {
+            "title": "快柠檬官方网站 - VPN梯子、网络加速器与客户端下载",
+            "keywords": "快柠檬,快柠檬VPN,快柠檬机场,VPN梯子,网络加速,加速器,客户端下载,官网下载,机场订阅",
+            "description": "快柠檬提供机场订阅与VPN网络加速说明，梳理配置流程、使用场景与套餐入口，并给出客户端下载指引，便于在官网完成开通与连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lzikun.cn",
+    "host": "home.lzikun.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "726acdbdefc975f5465c93d901b9b6f0b3bfe72ff31a22dfeeb70a19738dc054",
+    "sitemap.xml": "77e16847b355d93acfe101493795904412615585820d48cc97d428fb98bae420",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a628ec9b961a61f4c042e94cc008b7534e118f08eab05e03a7587636821e7281",
+    "robots.txt": "ceeb7d115d8b5708398cfd2feca64839204059716e1bc4352b1ca9b85c15d26e",
+    "940dfd833797c37929976dc493086222.txt": "184b371debb5f647521ff557bbd39950872587214e671c40012918c64a1295b5"
+  },
+  "revision": "dd7776cf4b43025fbd9321f5c8b706d072b19578efcf3773af71fdfd21123817"
+}
